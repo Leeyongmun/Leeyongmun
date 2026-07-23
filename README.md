@@ -20,8 +20,5 @@
 <div align=center>
 	<br>
 	<img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=cocoyi00">
-	<img src="http://mazandi.herokuapp.com/api?handle=cocoyi00&theme=warm">
-  	<img src="https://github-readme-stats.vercel.app/api?username=Leeyongmun&show_icons=true&theme=holi">
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leeyongmun&layout=compact">
   	</br>
 </div>
