@@ -6,7 +6,6 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View%20Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://leeyongmun.github.io/portfolio/LeeYongmun_Portfolio.pdf)
 
-
 </div>
 
 ## 🚀 Projects
@@ -65,44 +64,33 @@ AI 음성 분석 기반 실시간 사투리 교정 게임
 
 ## 🛠️ Tech Stack
 
-**Languages**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Frameworks**  
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-
-**Databases & Cache**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Messaging & Storage**  
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-
-**DevOps & Collaboration**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+| Category | Skills |
+| --- | --- |
+| Languages | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| Frameworks | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
+| Databases & Cache | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| Messaging & Storage | ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white) ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white) |
+| DevOps & Collaboration | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
 
 ## 🏆 Achievements
 
-- `2025.07 – 2026.06` SSAFY 14기 (Java Track)
-- `2026.06` 삼성전자 대표이사상 우수상
-- `2026.05` 자율 프로젝트 우수상 (3위)
-- `2026.04` 삼성전자 연계 프로젝트 우수상 (2위)
-- `2025.12` SSAFY 1학기 성적우수상 (1위)
+| Date | Achievement |
+| --- | --- |
+| 2025.07 – 2026.06 | SSAFY 14기 (Java Track) |
+| 2026.06 | 삼성전자 대표이사상 우수상 |
+| 2026.05 | 자율 프로젝트 우수상 (3위) |
+| 2026.04 | 삼성전자 연계 프로젝트 우수상 (2위) |
+| 2025.12 | SSAFY 1학기 성적우수상 (1위) |
 
 ## 📜 Certifications
 
-- `2026.11` ADsP
-- `2026.03` 삼성 SW 역량테스트 B형 (Pro)
-- `2025.12` PCCP Lv.5 (C++, 1000점)
-- `2025.12` SQLD
-- `2025.06` 정보처리기사
+| Date | Certification |
+| --- | --- |
+| 2026.11 | ADsP |
+| 2026.03 | 삼성 SW 역량테스트 B형 (Pro) |
+| 2025.12 | PCCP Lv.5 (C++, 1000점) |
+| 2025.12 | SQLD |
+| 2025.06 | 정보처리기사 |
 
 ## 📚 Problem Solving
 
