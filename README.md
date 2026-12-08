@@ -4,7 +4,7 @@
 
 ### 문제를 고민하고 해결하는 과정에서 성취감을 느끼는 개발자, 이용문입니다.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Leeyongmun/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://leeyongmun.github.io/portfolio/LeeYongmun_Portfolio.pdf)
 
 
 </div>
